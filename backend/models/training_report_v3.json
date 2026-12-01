@@ -1,0 +1,1229 @@
+{
+  "version": "v3",
+  "accuracy": 0.9,
+  "train_samples": 321,
+  "test_samples": 150,
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "feature_count": 198,
+  "raw_feature_count": 126,
+  "geometric_feature_count": 72,
+  "train_sessions": [
+    "S01",
+    "S03"
+  ],
+  "test_sessions": [
+    "S02"
+  ],
+  "classification_report": {
+    "A": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 30.0
+    },
+    "B": {
+      "precision": 1.0,
+      "recall": 0.7,
+      "f1-score": 0.8235294117647058,
+      "support": 30.0
+    },
+    "C": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 30.0
+    },
+    "D": {
+      "precision": 0.896551724137931,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.8813559322033898,
+      "support": 30.0
+    },
+    "E": {
+      "precision": 0.8108108108108109,
+      "recall": 1.0,
+      "f1-score": 0.8955223880597015,
+      "support": 30.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.9129010784183198,
+      "recall": 0.9,
+      "f1-score": 0.8978003792968062,
+      "support": 150.0
+    },
+    "weighted avg": {
+      "precision": 0.9129010784183199,
+      "recall": 0.9,
+      "f1-score": 0.8978003792968061,
+      "support": 150.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      28,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      21,
+      1,
+      1,
+      7
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      26,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30
+    ]
+  ],
+  "model_comparison": {
+    "V1": {
+      "accuracy": 0.86,
+      "classification_report": {
+        "A": {
+          "precision": 0.8275862068965517,
+          "recall": 0.8,
+          "f1-score": 0.8135593220338984,
+          "support": 30.0
+        },
+        "B": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 30.0
+        },
+        "C": {
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9666666666666667,
+          "support": 30.0
+        },
+        "D": {
+          "precision": 0.7647058823529411,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8125,
+          "support": 30.0
+        },
+        "E": {
+          "precision": 0.8108108108108109,
+          "recall": 1.0,
+          "f1-score": 0.8955223880597015,
+          "support": 30.0
+        },
+        "accuracy": 0.86,
+        "macro avg": {
+          "precision": 0.873953913345394,
+          "recall": 0.8600000000000001,
+          "f1-score": 0.8576496753520534,
+          "support": 150.0
+        },
+        "weighted avg": {
+          "precision": 0.8739539133453942,
+          "recall": 0.86,
+          "f1-score": 0.8576496753520534,
+          "support": 150.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          20,
+          0,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          29,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      ]
+    },
+    "V2": {
+      "accuracy": 0.86,
+      "classification_report": {
+        "A": {
+          "precision": 0.896551724137931,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8813559322033898,
+          "support": 30.0
+        },
+        "B": {
+          "precision": 1.0,
+          "recall": 0.6333333333333333,
+          "f1-score": 0.7755102040816326,
+          "support": 30.0
+        },
+        "C": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 30.0
+        },
+        "D": {
+          "precision": 0.7741935483870968,
+          "recall": 0.8,
+          "f1-score": 0.7868852459016393,
+          "support": 30.0
+        },
+        "E": {
+          "precision": 0.8108108108108109,
+          "recall": 1.0,
+          "f1-score": 0.8955223880597015,
+          "support": 30.0
+        },
+        "accuracy": 0.86,
+        "macro avg": {
+          "precision": 0.8727818049024618,
+          "recall": 0.86,
+          "f1-score": 0.8553547540492726,
+          "support": 150.0
+        },
+        "weighted avg": {
+          "precision": 0.8727818049024618,
+          "recall": 0.86,
+          "f1-score": 0.8553547540492726,
+          "support": 150.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          26,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          19,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      ]
+    },
+    "V3": {
+      "accuracy": 0.9,
+      "classification_report": {
+        "A": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 30.0
+        },
+        "B": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1-score": 0.8235294117647058,
+          "support": 30.0
+        },
+        "C": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1-score": 0.9230769230769231,
+          "support": 30.0
+        },
+        "D": {
+          "precision": 0.896551724137931,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8813559322033898,
+          "support": 30.0
+        },
+        "E": {
+          "precision": 0.8108108108108109,
+          "recall": 1.0,
+          "f1-score": 0.8955223880597015,
+          "support": 30.0
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+          "precision": 0.9129010784183198,
+          "recall": 0.9,
+          "f1-score": 0.8978003792968062,
+          "support": 150.0
+        },
+        "weighted avg": {
+          "precision": 0.9129010784183199,
+          "recall": 0.9,
+          "f1-score": 0.8978003792968061,
+          "support": 150.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          21,
+          1,
+          1,
+          7
+        ],
+        [
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          26,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30
+        ]
+      ]
+    }
+  },
+  "recall_comparison": [
+    {
+      "label": "A",
+      "recall_v1": 0.8,
+      "recall_v2": 0.8666666666666667,
+      "recall_v3": 0.9333333333333333
+    },
+    {
+      "label": "B",
+      "recall_v1": 0.6666666666666666,
+      "recall_v2": 0.6333333333333333,
+      "recall_v3": 0.7
+    },
+    {
+      "label": "C",
+      "recall_v1": 0.9666666666666667,
+      "recall_v2": 1.0,
+      "recall_v3": 1.0
+    },
+    {
+      "label": "D",
+      "recall_v1": 0.8666666666666667,
+      "recall_v2": 0.8,
+      "recall_v3": 0.8666666666666667
+    },
+    {
+      "label": "E",
+      "recall_v1": 1.0,
+      "recall_v2": 1.0,
+      "recall_v3": 1.0
+    }
+  ],
+  "error_comparison": [
+    {
+      "actual": "B",
+      "predicted": "E",
+      "errors_v1": 7,
+      "errors_v2": 7,
+      "errors_v3": 7
+    },
+    {
+      "actual": "A",
+      "predicted": "D",
+      "errors_v1": 6,
+      "errors_v2": 4,
+      "errors_v3": 2
+    },
+    {
+      "actual": "D",
+      "predicted": "A",
+      "errors_v1": 3,
+      "errors_v2": 3,
+      "errors_v3": 0
+    },
+    {
+      "actual": "B",
+      "predicted": "D",
+      "errors_v1": 2,
+      "errors_v2": 3,
+      "errors_v3": 1
+    },
+    {
+      "actual": "D",
+      "predicted": "C",
+      "errors_v1": 1,
+      "errors_v2": 3,
+      "errors_v3": 4
+    }
+  ],
+  "feature_importance": {
+    "raw_total": 0.47880250044012657,
+    "geometric_total": 0.5211974995598736,
+    "ranking": [
+      {
+        "feature": "h1_tip_distance_8_12",
+        "importance": 0.03969013993559104
+      },
+      {
+        "feature": "h1_angle_9_10_11",
+        "importance": 0.029026529509373355
+      },
+      {
+        "feature": "h1_angle_5_6_7",
+        "importance": 0.028422971517497588
+      },
+      {
+        "feature": "h1_tip_distance_8_16",
+        "importance": 0.02820886387870571
+      },
+      {
+        "feature": "h1_y1",
+        "importance": 0.0234643840624053
+      },
+      {
+        "feature": "h1_angle_14_15_16",
+        "importance": 0.023026823679692922
+      },
+      {
+        "feature": "h1_extension_ring",
+        "importance": 0.022995701400622362
+      },
+      {
+        "feature": "h1_angle_10_11_12",
+        "importance": 0.02229519710299175
+      },
+      {
+        "feature": "h1_y6",
+        "importance": 0.02131714350919673
+      },
+      {
+        "feature": "h1_tip_distance_8_20",
+        "importance": 0.019559071612978787
+      },
+      {
+        "feature": "h1_extension_index",
+        "importance": 0.019170642933853947
+      },
+      {
+        "feature": "h1_extension_middle",
+        "importance": 0.017855604442913363
+      },
+      {
+        "feature": "h1_y20",
+        "importance": 0.016481472160302598
+      },
+      {
+        "feature": "h1_angle_0_5_6",
+        "importance": 0.015916219162661432
+      },
+      {
+        "feature": "h1_angle_13_14_15",
+        "importance": 0.01584118323501555
+      },
+      {
+        "feature": "h1_y19",
+        "importance": 0.014617164465606609
+      },
+      {
+        "feature": "h1_y10",
+        "importance": 0.014508675966360352
+      },
+      {
+        "feature": "h1_angle_18_19_20",
+        "importance": 0.014434102017001174
+      },
+      {
+        "feature": "h1_x15",
+        "importance": 0.013864825499296952
+      },
+      {
+        "feature": "h1_y5",
+        "importance": 0.013600843937291279
+      },
+      {
+        "feature": "h1_wrist_distance_16",
+        "importance": 0.013430163348843015
+      },
+      {
+        "feature": "h1_x16",
+        "importance": 0.012866531503608211
+      },
+      {
+        "feature": "h1_wrist_distance_12",
+        "importance": 0.012606378941837445
+      },
+      {
+        "feature": "h1_angle_0_9_10",
+        "importance": 0.011455087344076624
+      },
+      {
+        "feature": "h1_y12",
+        "importance": 0.011355567158672492
+      },
+      {
+        "feature": "h0_y8",
+        "importance": 0.011048124508752333
+      },
+      {
+        "feature": "h1_y17",
+        "importance": 0.010722266638061377
+      },
+      {
+        "feature": "h1_y16",
+        "importance": 0.010491483219207998
+      },
+      {
+        "feature": "h1_tip_distance_16_20",
+        "importance": 0.010276506940407765
+      },
+      {
+        "feature": "h1_tip_distance_12_16",
+        "importance": 0.009919610855167292
+      },
+      {
+        "feature": "h1_y18",
+        "importance": 0.009876361170802643
+      },
+      {
+        "feature": "h1_angle_0_17_18",
+        "importance": 0.009616794660140794
+      },
+      {
+        "feature": "h1_x12",
+        "importance": 0.008781225251978218
+      },
+      {
+        "feature": "h1_y13",
+        "importance": 0.008605601918391513
+      },
+      {
+        "feature": "h1_angle_0_13_14",
+        "importance": 0.008486130439480986
+      },
+      {
+        "feature": "h0_extension_ring",
+        "importance": 0.008310485087906718
+      },
+      {
+        "feature": "h0_x8",
+        "importance": 0.008211972492052473
+      },
+      {
+        "feature": "h1_y11",
+        "importance": 0.007992317529928234
+      },
+      {
+        "feature": "h1_x1",
+        "importance": 0.007389950586448956
+      },
+      {
+        "feature": "h1_y14",
+        "importance": 0.007228702196337745
+      },
+      {
+        "feature": "h1_x17",
+        "importance": 0.007098940991171967
+      },
+      {
+        "feature": "h0_y7",
+        "importance": 0.007063887883807788
+      },
+      {
+        "feature": "h1_x11",
+        "importance": 0.006909988084713099
+      },
+      {
+        "feature": "h0_x7",
+        "importance": 0.006622136708207649
+      },
+      {
+        "feature": "h1_z1",
+        "importance": 0.006590427714417633
+      },
+      {
+        "feature": "h1_y15",
+        "importance": 0.006296354451021116
+      },
+      {
+        "feature": "h0_z4",
+        "importance": 0.006261502505762264
+      },
+      {
+        "feature": "h0_angle_13_14_15",
+        "importance": 0.005890739347709518
+      },
+      {
+        "feature": "h1_y7",
+        "importance": 0.005552375980936386
+      },
+      {
+        "feature": "h0_angle_10_11_12",
+        "importance": 0.005310158815290084
+      },
+      {
+        "feature": "h1_wrist_distance_20",
+        "importance": 0.005223731349782967
+      },
+      {
+        "feature": "h1_extension_pinky",
+        "importance": 0.005127510689223541
+      },
+      {
+        "feature": "h1_angle_6_7_8",
+        "importance": 0.00505056846987526
+      },
+      {
+        "feature": "h1_angle_2_3_4",
+        "importance": 0.004772771651875808
+      },
+      {
+        "feature": "h0_angle_17_18_19",
+        "importance": 0.004761118791867795
+      },
+      {
+        "feature": "h0_x6",
+        "importance": 0.004652455244171186
+      },
+      {
+        "feature": "h1_y9",
+        "importance": 0.004648113189509123
+      },
+      {
+        "feature": "h1_angle_1_2_3",
+        "importance": 0.004621795819601779
+      },
+      {
+        "feature": "h1_x14",
+        "importance": 0.004538451271748241
+      },
+      {
+        "feature": "h0_angle_0_13_14",
+        "importance": 0.004512684294674071
+      },
+      {
+        "feature": "h0_y6",
+        "importance": 0.004418700487003831
+      },
+      {
+        "feature": "h1_x18",
+        "importance": 0.00426468177051039
+      },
+      {
+        "feature": "h1_tip_distance_12_20",
+        "importance": 0.004183489684224177
+      },
+      {
+        "feature": "h0_z17",
+        "importance": 0.004154123343597634
+      },
+      {
+        "feature": "h0_z12",
+        "importance": 0.004145233034451483
+      },
+      {
+        "feature": "h0_wrist_distance_12",
+        "importance": 0.004133040642215467
+      },
+      {
+        "feature": "h1_y2",
+        "importance": 0.003992859174984442
+      },
+      {
+        "feature": "h0_wrist_distance_16",
+        "importance": 0.003910632871521624
+      },
+      {
+        "feature": "h0_x16",
+        "importance": 0.003824470290566574
+      },
+      {
+        "feature": "h1_y8",
+        "importance": 0.003787869736608743
+      },
+      {
+        "feature": "h0_x12",
+        "importance": 0.003682207145588109
+      },
+      {
+        "feature": "h0_z10",
+        "importance": 0.003618724045754289
+      },
+      {
+        "feature": "h0_x2",
+        "importance": 0.003606131891423595
+      },
+      {
+        "feature": "h0_x1",
+        "importance": 0.00355741313453035
+      },
+      {
+        "feature": "h0_angle_0_17_18",
+        "importance": 0.003497100920849285
+      },
+      {
+        "feature": "h0_tip_distance_8_12",
+        "importance": 0.00349101111676684
+      },
+      {
+        "feature": "h1_x20",
+        "importance": 0.0034784508250984046
+      },
+      {
+        "feature": "h0_z13",
+        "importance": 0.003441820122705806
+      },
+      {
+        "feature": "h0_z18",
+        "importance": 0.0034261525170694146
+      },
+      {
+        "feature": "h0_z3",
+        "importance": 0.0033770568953267544
+      },
+      {
+        "feature": "h0_y17",
+        "importance": 0.0032720331669310997
+      },
+      {
+        "feature": "h0_z8",
+        "importance": 0.0032557472562511768
+      },
+      {
+        "feature": "h0_extension_pinky",
+        "importance": 0.0032532641948585656
+      },
+      {
+        "feature": "h1_angle_17_18_19",
+        "importance": 0.0031914242785952267
+      },
+      {
+        "feature": "h1_tip_distance_4_8",
+        "importance": 0.0031602060709442535
+      },
+      {
+        "feature": "h1_x8",
+        "importance": 0.0031596706836318463
+      },
+      {
+        "feature": "h0_angle_9_10_11",
+        "importance": 0.0031578713675779998
+      },
+      {
+        "feature": "h0_tip_distance_4_12",
+        "importance": 0.003085973987142155
+      },
+      {
+        "feature": "h1_tip_distance_4_12",
+        "importance": 0.0030768738079408804
+      },
+      {
+        "feature": "h0_y1",
+        "importance": 0.0030272392353435894
+      },
+      {
+        "feature": "h0_y9",
+        "importance": 0.003002812211776768
+      },
+      {
+        "feature": "h0_x15",
+        "importance": 0.0029958772535049654
+      },
+      {
+        "feature": "h0_z9",
+        "importance": 0.002947081865625004
+      },
+      {
+        "feature": "h1_x7",
+        "importance": 0.002920221346785958
+      },
+      {
+        "feature": "h0_angle_14_15_16",
+        "importance": 0.002905582680552435
+      },
+      {
+        "feature": "h0_angle_5_6_7",
+        "importance": 0.0028868024388643077
+      },
+      {
+        "feature": "h0_z16",
+        "importance": 0.0028659655764888027
+      },
+      {
+        "feature": "h0_z15",
+        "importance": 0.0028444133899669074
+      },
+      {
+        "feature": "h0_angle_2_3_4",
+        "importance": 0.0027869724638417952
+      },
+      {
+        "feature": "h0_z11",
+        "importance": 0.002742147251688731
+      },
+      {
+        "feature": "h0_extension_index",
+        "importance": 0.0027270753536231653
+      },
+      {
+        "feature": "h0_y5",
+        "importance": 0.002714784349583265
+      },
+      {
+        "feature": "h0_tip_distance_4_16",
+        "importance": 0.0026560139870818677
+      },
+      {
+        "feature": "h0_tip_distance_4_8",
+        "importance": 0.002600549847618463
+      },
+      {
+        "feature": "h0_x5",
+        "importance": 0.0025929645133353826
+      },
+      {
+        "feature": "h0_angle_0_1_2",
+        "importance": 0.0025751852425937877
+      },
+      {
+        "feature": "h1_x3",
+        "importance": 0.002542805417177646
+      },
+      {
+        "feature": "h1_z6",
+        "importance": 0.002525396807014345
+      },
+      {
+        "feature": "h0_tip_distance_12_20",
+        "importance": 0.0025050862176856565
+      },
+      {
+        "feature": "h0_angle_0_9_10",
+        "importance": 0.002475861073375417
+      },
+      {
+        "feature": "h0_z7",
+        "importance": 0.002446126070969675
+      },
+      {
+        "feature": "h1_x19",
+        "importance": 0.002399950162024587
+      },
+      {
+        "feature": "h1_wrist_distance_4",
+        "importance": 0.00238602592827774
+      },
+      {
+        "feature": "h0_z2",
+        "importance": 0.0023759193876157813
+      },
+      {
+        "feature": "h0_x11",
+        "importance": 0.0023447965143334913
+      },
+      {
+        "feature": "h0_z1",
+        "importance": 0.0023262864138155863
+      },
+      {
+        "feature": "h1_x9",
+        "importance": 0.002293582399244539
+      },
+      {
+        "feature": "h1_z5",
+        "importance": 0.002267589040924368
+      },
+      {
+        "feature": "h0_extension_thumb",
+        "importance": 0.002256485260784963
+      },
+      {
+        "feature": "h0_y13",
+        "importance": 0.002219635004306698
+      },
+      {
+        "feature": "h1_angle_0_1_2",
+        "importance": 0.0021957781956546776
+      },
+      {
+        "feature": "h0_extension_middle",
+        "importance": 0.0021927154837028447
+      },
+      {
+        "feature": "h1_x2",
+        "importance": 0.0021470158334198648
+      },
+      {
+        "feature": "h0_z14",
+        "importance": 0.0021424936282198907
+      },
+      {
+        "feature": "h0_tip_distance_8_16",
+        "importance": 0.002091248278139177
+      },
+      {
+        "feature": "h0_z19",
+        "importance": 0.002059147290200559
+      },
+      {
+        "feature": "h1_tip_distance_4_20",
+        "importance": 0.00205181525030417
+      },
+      {
+        "feature": "h0_angle_0_5_6",
+        "importance": 0.002024643961906599
+      },
+      {
+        "feature": "h1_x6",
+        "importance": 0.0020187661610817694
+      },
+      {
+        "feature": "h0_y2",
+        "importance": 0.0019035812179529956
+      },
+      {
+        "feature": "h0_x9",
+        "importance": 0.001897343981215357
+      },
+      {
+        "feature": "h0_z20",
+        "importance": 0.001893666694096811
+      },
+      {
+        "feature": "h1_z2",
+        "importance": 0.0018657364493713776
+      },
+      {
+        "feature": "h0_tip_distance_16_20",
+        "importance": 0.0018544418355691383
+      },
+      {
+        "feature": "h1_x5",
+        "importance": 0.0018473307612405863
+      },
+      {
+        "feature": "h0_wrist_distance_8",
+        "importance": 0.0018471186831030273
+      },
+      {
+        "feature": "h0_x4",
+        "importance": 0.0018212485486924365
+      },
+      {
+        "feature": "h0_angle_1_2_3",
+        "importance": 0.0017808945930697703
+      },
+      {
+        "feature": "h0_x19",
+        "importance": 0.0017802436709172067
+      },
+      {
+        "feature": "h1_z9",
+        "importance": 0.0017568067365006745
+      },
+      {
+        "feature": "h1_wrist_distance_8",
+        "importance": 0.0017408049715017815
+      },
+      {
+        "feature": "h0_wrist_distance_20",
+        "importance": 0.0016649120120949
+      },
+      {
+        "feature": "h0_y12",
+        "importance": 0.0015244021094936897
+      },
+      {
+        "feature": "h0_x18",
+        "importance": 0.0015029295126410725
+      },
+      {
+        "feature": "h1_x4",
+        "importance": 0.0014677579646028677
+      },
+      {
+        "feature": "h0_x3",
+        "importance": 0.0014427720732457744
+      },
+      {
+        "feature": "h0_y11",
+        "importance": 0.001437785799074804
+      },
+      {
+        "feature": "h1_tip_distance_4_16",
+        "importance": 0.001430074449411515
+      },
+      {
+        "feature": "h1_z3",
+        "importance": 0.001417613614941961
+      },
+      {
+        "feature": "h0_angle_6_7_8",
+        "importance": 0.0014048959089395924
+      },
+      {
+        "feature": "h0_y15",
+        "importance": 0.0014006065853551977
+      },
+      {
+        "feature": "h1_x10",
+        "importance": 0.001352330368201918
+      },
+      {
+        "feature": "h0_tip_distance_8_20",
+        "importance": 0.0012996508467043597
+      },
+      {
+        "feature": "h0_y10",
+        "importance": 0.001159626141819075
+      },
+      {
+        "feature": "h1_x13",
+        "importance": 0.0011374901278842042
+      },
+      {
+        "feature": "h0_y16",
+        "importance": 0.0011341236824972299
+      },
+      {
+        "feature": "h1_z12",
+        "importance": 0.0011202290344376575
+      },
+      {
+        "feature": "h0_y3",
+        "importance": 0.0010774513565489196
+      },
+      {
+        "feature": "h1_z17",
+        "importance": 0.00107542599828665
+      },
+      {
+        "feature": "h0_wrist_distance_4",
+        "importance": 0.0010751951097708538
+      },
+      {
+        "feature": "h1_z4",
+        "importance": 0.0010629271567869935
+      },
+      {
+        "feature": "h0_x17",
+        "importance": 0.0010424902585000465
+      },
+      {
+        "feature": "h0_tip_distance_4_20",
+        "importance": 0.001039033317513955
+      },
+      {
+        "feature": "h0_x13",
+        "importance": 0.0009821227497333461
+      },
+      {
+        "feature": "h0_tip_distance_12_16",
+        "importance": 0.0009772972206272992
+      },
+      {
+        "feature": "h0_y20",
+        "importance": 0.0009732090833520141
+      },
+      {
+        "feature": "h1_z20",
+        "importance": 0.000902676028171128
+      },
+      {
+        "feature": "h0_x10",
+        "importance": 0.0008992903531034194
+      },
+      {
+        "feature": "h1_z15",
+        "importance": 0.0008963782456698018
+      },
+      {
+        "feature": "h0_y14",
+        "importance": 0.0008954536204007832
+      },
+      {
+        "feature": "h0_y19",
+        "importance": 0.0008942795540674114
+      },
+      {
+        "feature": "h1_extension_thumb",
+        "importance": 0.0008511853872425343
+      },
+      {
+        "feature": "h0_z5",
+        "importance": 0.0008451833063417947
+      },
+      {
+        "feature": "h0_z6",
+        "importance": 0.000833245498751028
+      },
+      {
+        "feature": "h0_x20",
+        "importance": 0.0008168117111730982
+      },
+      {
+        "feature": "h1_z7",
+        "importance": 0.0007831071812199744
+      },
+      {
+        "feature": "h1_z8",
+        "importance": 0.000779085686264944
+      },
+      {
+        "feature": "h0_y18",
+        "importance": 0.0007665676147930403
+      },
+      {
+        "feature": "h1_z19",
+        "importance": 0.0007527932089880839
+      },
+      {
+        "feature": "h1_z11",
+        "importance": 0.0007445978642051704
+      },
+      {
+        "feature": "h0_x14",
+        "importance": 0.0007083011711432138
+      },
+      {
+        "feature": "h1_z16",
+        "importance": 0.0006693406786676632
+      },
+      {
+        "feature": "h0_present",
+        "importance": 0.0006647104063934397
+      },
+      {
+        "feature": "h1_z13",
+        "importance": 0.0006566544534752073
+      },
+      {
+        "feature": "h1_z10",
+        "importance": 0.0006266603912949003
+      },
+      {
+        "feature": "h0_y4",
+        "importance": 0.0005937076575989767
+      },
+      {
+        "feature": "h1_y4",
+        "importance": 0.0005651731480059552
+      },
+      {
+        "feature": "h1_y3",
+        "importance": 0.00046346347771928823
+      },
+      {
+        "feature": "h1_z14",
+        "importance": 0.00042291335369152623
+      },
+      {
+        "feature": "h1_z18",
+        "importance": 0.00032395411133866
+      },
+      {
+        "feature": "h0_angle_18_19_20",
+        "importance": 0.00029326693462732663
+      },
+      {
+        "feature": "h0_x0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h0_y0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h0_z0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h1_x0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h1_y0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h1_z0",
+        "importance": 0.0
+      },
+      {
+        "feature": "h1_present",
+        "importance": 0.0
+      }
+    ]
+  }
+}

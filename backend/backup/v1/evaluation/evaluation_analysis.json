@@ -1,0 +1,211 @@
+{
+  "accuracy": 0.86,
+  "train_samples": 150,
+  "test_samples": 150,
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      1,
+      20,
+      0,
+      2,
+      7
+    ],
+    [
+      1,
+      0,
+      29,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      26,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30
+    ]
+  ],
+  "normalized_confusion_matrix": [
+    [
+      80.0,
+      0.0,
+      0.0,
+      20.0,
+      0.0
+    ],
+    [
+      3.33,
+      66.67,
+      0.0,
+      6.67,
+      23.33
+    ],
+    [
+      3.33,
+      0.0,
+      96.67,
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      0.0,
+      3.33,
+      86.67,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      100.0
+    ]
+  ],
+  "per_class_analysis": [
+    {
+      "label": "A",
+      "total_samples": 30,
+      "correct": 24,
+      "incorrect": 6,
+      "recall_percentage": 80.0,
+      "mistakes": [
+        {
+          "predicted_as": "D",
+          "count": 6,
+          "percentage": 20.0
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "total_samples": 30,
+      "correct": 20,
+      "incorrect": 10,
+      "recall_percentage": 66.67,
+      "mistakes": [
+        {
+          "predicted_as": "E",
+          "count": 7,
+          "percentage": 23.33
+        },
+        {
+          "predicted_as": "D",
+          "count": 2,
+          "percentage": 6.67
+        },
+        {
+          "predicted_as": "A",
+          "count": 1,
+          "percentage": 3.33
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "total_samples": 30,
+      "correct": 29,
+      "incorrect": 1,
+      "recall_percentage": 96.67,
+      "mistakes": [
+        {
+          "predicted_as": "A",
+          "count": 1,
+          "percentage": 3.33
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "total_samples": 30,
+      "correct": 26,
+      "incorrect": 4,
+      "recall_percentage": 86.67,
+      "mistakes": [
+        {
+          "predicted_as": "A",
+          "count": 3,
+          "percentage": 10.0
+        },
+        {
+          "predicted_as": "C",
+          "count": 1,
+          "percentage": 3.33
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "total_samples": 30,
+      "correct": 30,
+      "incorrect": 0,
+      "recall_percentage": 100.0,
+      "mistakes": []
+    }
+  ],
+  "dominant_misclassifications": [
+    {
+      "actual": "B",
+      "predicted": "E",
+      "count": 7,
+      "percentage": 23.33
+    },
+    {
+      "actual": "A",
+      "predicted": "D",
+      "count": 6,
+      "percentage": 20.0
+    },
+    {
+      "actual": "D",
+      "predicted": "A",
+      "count": 3,
+      "percentage": 10.0
+    },
+    {
+      "actual": "B",
+      "predicted": "D",
+      "count": 2,
+      "percentage": 6.67
+    },
+    {
+      "actual": "B",
+      "predicted": "A",
+      "count": 1,
+      "percentage": 3.33
+    },
+    {
+      "actual": "C",
+      "predicted": "A",
+      "count": 1,
+      "percentage": 3.33
+    },
+    {
+      "actual": "D",
+      "predicted": "C",
+      "count": 1,
+      "percentage": 3.33
+    }
+  ]
+}
